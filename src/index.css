@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --salon-primary: #8B7355;
+  --salon-primary-dark: #6F5B3E;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FAF6F1;
+}
+
+.btn-primary {
+  @apply bg-salon-primary text-white font-medium py-3 px-6 rounded-lg transition-colors;
+}
+
+.btn-primary:hover {
+  @apply bg-salon-primary-dark;
+}
+
+.btn-primary:disabled {
+  @apply bg-gray-300 cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply bg-white text-gray-700 border border-gray-300 font-medium py-3 px-6 rounded-lg transition-colors;
+}
+
+.btn-secondary:hover {
+  @apply bg-gray-50;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm p-4;
+}
